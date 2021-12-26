@@ -10,7 +10,8 @@
 
 ### 既存石造物の確認情報投稿手順
 
-[こちらのpdf](https://github.com/code4history/TatebayashiStones/blob/master/%E9%A4%A8%E6%9E%97%E5%B8%82%E3%81%AE%E7%9F%B3%E9%80%A0%E7%89%A9%E8%AA%BF%E6%9F%BB.pdf)の手順に従って、確認情報を報告してください。
+[こちらのpdf](https://github.com/code4history/TatebayashiStones/blob/master/%E9%A4%A8%E6%9E%97%E5%B8%82%E3%81%AE%E7%9F%B3%E9%80%A0%E7%89%A9%E8%AA%BF%E6%9F%BB.pdf)の手順に従って、確認情報を報告してください。  
+なお、石造物ピンのうち、オレンジ色の背景を背負っているピンが近況未調査のピンですので、調査することが求められています(位置も多くが町名などでまとめたレベルで、正確な場所ではありません)。
 
 ### 新規発見石造物の投稿手順
 
